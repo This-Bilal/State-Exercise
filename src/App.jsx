@@ -1,7 +1,7 @@
 import React from 'react'
 import Counter from './Counter'
 import Details from './Details'
-import Toggle from './assets/Toggle'
+import Toggle from './Toggle'
 
 const App = () => {
   return (
